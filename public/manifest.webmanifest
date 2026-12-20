@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "Maestro",
+  "short_name": "Maestro",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": [
+    {
+      "src": "/maestro.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

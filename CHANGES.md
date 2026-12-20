@@ -1,0 +1,72 @@
+# Maestro Community
+
+Based on the Apache-2.0 portions of [OpenMausBot 0.1.212](https://github.com/milind-soni/OpenMausBot/tree/21cf32ac1873c6743f6469443703fe30433df29c). The distribution omits Enterprise, upstream automation, selected media and private installations. It adds a local web entry point, original Maestro identity, native team and conversation navigation, project tools, workflows, review and a WhatsApp simulator. The original APIs keep their protocol identifiers. The upstream copyright and third-party notices remain in NOTICE and third_party.
+
+## Files added or changed by Maestro contributors
+
+- `.gitignore`
+- `CHANGES.md`
+- `CONTRIBUTING.md`
+- `LICENSING.md`
+- `NOTICE`
+- `README.md`
+- `SECURITY.md`
+- `index.html`
+- `package.json`
+- `public/app-icon.svg`
+- `public/maestro.svg`
+- `public/manifest.webmanifest`
+- `scripts/maestro.mjs`
+- `server/brand.ts`
+- `server/index.ts`
+- `server/maestro-run/actions.ts`
+- `server/maestro-run/engine.test.ts`
+- `server/maestro-run/engine.ts`
+- `server/maestro-run/io.ts`
+- `server/maestro-run/resources.ts`
+- `server/maestro-run/routes.ts`
+- `server/maestro-wa/inbox.ts`
+- `server/maestro-wa/providers.ts`
+- `server/routes/maestro-access.ts`
+- `server/routes/maestro-native.test.ts`
+- `server/routes/maestro-native.ts`
+- `server/routes/maestro-whatsapp.test.ts`
+- `server/routes/maestro-whatsapp.ts`
+- `server/routes/maestro.test.ts`
+- `server/routes/maestro.ts`
+- `server/routes/pass.ts`
+- `shared/maestro-access.ts`
+- `shared/maestro-flows.ts`
+- `shared/maestro-native.ts`
+- `shared/maestro-operations.ts`
+- `shared/maestro-whatsapp.ts`
+- `shared/maestro.ts`
+- `src/App.tsx`
+- `src/components/GroupView.tsx`
+- `src/components/RenameTitle.tsx`
+- `src/components/Sidebar.tsx`
+- `src/components/SidebarNewRoomPanel.tsx`
+- `src/components/maestro/Companies.tsx`
+- `src/components/maestro/Desk.tsx`
+- `src/components/maestro/FlowFields.tsx`
+- `src/components/maestro/Operations.tsx`
+- `src/components/maestro/PolicyFields.tsx`
+- `src/components/maestro/Projects.tsx`
+- `src/components/maestro/Review.tsx`
+- `src/components/maestro/RoomTools.tsx`
+- `src/components/maestro/WhatsApp.tsx`
+- `src/components/maestro/desk.css`
+- `src/components/maestro/flows.css`
+- `src/components/maestro/operations.css`
+- `src/components/maestro/registration.css`
+- `src/components/maestro/work.test.ts`
+- `src/components/maestro/work.ts`
+- `src/components/room-feed/RoomFeedView.tsx`
+- `src/lib/app-links.ts`
+- `src/lib/brand.ts`
+- `src/lib/maestro-preview.ts`
+- `src/lib/skins.ts`
+- `src/locales/en.json`
+- `src/locales/pt-br.json`
+- `src/main.tsx`
+- `src/pair/PairPage.tsx`

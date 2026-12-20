@@ -1,0 +1,112 @@
+/* Modified for Maestro Community. See CHANGES.md and NOTICE. */
+.mds-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+}
+.mds-links button {
+  font-size: 12px;
+  min-height: 32px;
+}
+.mds .mds-registration {
+  max-width: 760px;
+  gap: 16px;
+}
+.mds .mds-parent, .mds .mds-result, .mds .mds-impact {
+  padding: 12px 16px;
+  background: var(--color-panel);
+  font-size: 13px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.mds .mds-result span {
+  margin-inline-start: 12px;
+  color: var(--color-ink-secondary);
+  font-size: 12px;
+}
+.mds .mds-result small, .mds .mds-impact small {
+  margin-block-start: 4px;
+}
+.mds-company-pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: flex-end;
+}
+.mds-company-pair > label {
+  flex: 1 1 200px;
+}
+.mds .mds-policy {
+  min-width: 0;
+  border: none;
+  padding: 0;
+}
+.mds-policy legend {
+  margin-block-end: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.mds .mds-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mds .mds-choices button {
+  min-height: 36px;
+  white-space: normal;
+  padding-inline: 12px;
+}
+.mds .mds-policy button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--color-accent-text) 12%, var(--color-app));
+  color: var(--color-accent-text);
+  border-color: var(--color-accent-border);
+}
+.mds .mds-tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 8px;
+  margin-block-start: 8px;
+}
+.mds .mds-policy > small {
+  margin-block-start: 8px;
+}
+.mds .mds-tools button {
+  align-items: stretch;
+  flex-direction: column;
+  text-align: start;
+  gap: 4px;
+  padding: 12px;
+  height: auto;
+  white-space: normal;
+  min-width: 0;
+}
+.mds-tools button span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mds-tools button svg + svg { margin-inline-start: auto; }
+.mds .mds-tools small { font-weight: 415; }
+.mds .mds-toolbar > div:has([data-look="select"]) { max-width: 100%; }
+.mds .mds-form [data-select-trigger] { min-height: 36px; }
+.mds select[data-look="select"] { appearance: none; padding-inline-end: 32px; }
+.mds .mds-list small, .mds .mds-body > p { overflow-wrap: anywhere; }
+.mds .mds-list section > div { flex-wrap: wrap; }
+@media (max-width: 640px) {
+  .mds .mds-tools { grid-template-columns: minmax(0, 1fr); }
+  .mds .mds-tools button {
+    padding: 8px 12px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .mds .mds-tools small { text-align: end; }
+  .mds .mds-choices button { min-height: 40px; }
+}
+
+@media (max-width: 640px) {
+  .mds .mds-registration .mds-actions {
+    position: static;
+    box-shadow: none;
+  }
+}

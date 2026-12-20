@@ -1,0 +1,88 @@
+/* Modified for Maestro Community. See CHANGES.md and NOTICE. */
+.mds-flows {
+  background: var(--color-panel);
+  border: 1px solid var(--color-edge);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.mds-flows .mds-flow-toggle {
+  width: 100%;
+  text-align: start;
+  gap: 12px;
+  min-height: 40px;
+  font-weight: 570;
+  font-size: 15px;
+}
+.mds-flow-toggle span { flex: 1; }
+.mds-flow-toggle small { font-weight: 420; }
+.mds-flow-toggle[aria-expanded="true"] svg:last-child { transform: rotate(180deg); }
+.mds-flows > small { margin-top: 10px; }
+.mds-flow-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.65fr);
+  gap: 18px;
+  margin-top: 15px;
+}
+.mds-flow-menu { display: flex; flex-direction: column; gap: 3px; }
+.mds .mds-flow-menu button {
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: start;
+  gap: 1px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+}
+.mds-flow-menu span { font-weight: 510; }
+.mds-flow-menu button:hover { background: var(--color-raised-hover); }
+.mds-flow-menu button[data-flow="work"] { margin-top: 7px; }
+.mds .mds-flows button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--color-accent-text) 10%, var(--color-app));
+  border-color: color-mix(in srgb, var(--color-accent-border) 52%, transparent);
+  color: var(--color-accent-text);
+}
+.mds-flow-fields {
+  min-width: 0;
+  border-inline-start: 1px solid var(--color-edge);
+  padding-inline-start: 18px;
+}
+.mds-flow-fields section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  padding-block: 10px;
+}
+.mds-flow-fields section + section { border-top: 1px solid var(--color-edge); }
+.mds-flow-fields :is(input, [data-select-trigger]) { width: 100%; max-width: 100%; min-width: 0; }
+.mds-flow-fields :is(.mds-flow-title, .mds-flow-line, .mds-flow-chips) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.mds-flow-fields b { margin-inline-end: auto; font-size: 13px; font-weight: 550; }
+.mds-flow-title b { font-size: 15px; }
+.mds .mds-flow-fields :is(.mds-flow-title, .mds-flow-line) button {
+  color: var(--color-accent-text);
+  font-size: 12px;
+  min-height: 24px;
+}
+.mds .mds-flow-chips button {
+  min-height: 32px;
+  padding: 6px 9px;
+  font-size: 12px;
+}
+.mds .mds-flow-fields button svg { width: 13px; height: 13px; }
+@media (max-width: 700px) {
+  .mds-flow-layout { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .mds-flow-menu { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .mds .mds-flow-menu button { margin: 0; padding: 5px 7px; font-size: 12px; }
+  .mds-flow-fields { border: 0; padding-inline-start: 0; }
+  .mds-flows { padding: 10px; }
+}
+
+.mds .mds-place-option { display: flex; padding: 14px; align-items: center; gap: 10px; background: var(--color-panel); border-radius: 12px; }
+.mds .mds-place-option span { flex: 1; }
+.mds .mds-lab-note { margin-block-end: 14px; color: var(--color-accent-text); }

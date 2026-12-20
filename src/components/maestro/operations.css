@@ -1,0 +1,84 @@
+/* Modified for Maestro Community. See CHANGES.md and NOTICE. */
+.mds-ops {
+  container-type: inline-size;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.mds-console, .mds-runhead {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  gap: 28px;
+}
+.mds-runhead {
+  align-items: center;
+  padding-block-end: 20px;
+  margin-block-end: 20px;
+  border-bottom: 1px solid var(--color-edge);
+}
+.mds-runhead b { font-size: 15px; }
+.mds-ops [data-select-trigger] { width: 100%; min-height: 36px; }
+.mds-ops :is(.mds-field, .mds-field > div, .mds-console > *, .mds-runhead > *) { min-width: 0; max-width: 100%; }
+.mds-ops .mds-compose, .mds-ticket {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.mds .mds-ops textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 68px;
+  line-height: 1.55;
+}
+.mds-ops .mds-samples { gap: 6px 16px; }
+.mds .mds-samples button {
+  font-size: 12px;
+  color: var(--color-accent-text);
+  text-align: start;
+  min-height: 24px;
+}
+.mds .mds-samples button:hover { text-decoration: underline; }
+.mds-ops .mds-log {
+  background: var(--color-panel);
+  border: 1px solid var(--color-edge);
+  border-radius: 14px;
+  padding: 14px 18px;
+  align-self: start;
+  max-height: min(58vh, 680px);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.mds-runline, .mds-figures, .mds-usage {
+  display: flex;
+  align-items: center;
+  gap: 6px 12px;
+  flex-wrap: wrap;
+}
+.mds-runline b { margin-inline-end: auto; }
+.mds-runline > span { font-size: 12px; color: var(--color-ink-secondary); }
+.mds-log article {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: minmax(0, 1fr);
+  border-top: 1px solid var(--color-edge);
+  padding-block: 14px;
+}
+.mds-log article:last-child { padding-block-end: 0; }
+.mds-log [data-state="running"] .mds-runline span,
+.mds-log [data-state="finished"] .mds-runline span { color: var(--color-accent-text); }
+.mds-ops .mds-output, .mds-ticket {
+  background: color-mix(in srgb, var(--color-accent-text) 8%, var(--color-app));
+  border-radius: 10px;
+  padding: 12px;
+  white-space: pre-wrap;
+}
+.mds-ticket, .mds-usage { margin-top: 18px; }
+.mds-usage { color: var(--color-ink-secondary); flex-wrap: nowrap; }
+.mds-figures { font-size: 12px; }
+.mds-figures small { width: 100%; }
+.mds-ops .mds-log details { padding: 0; background: transparent; }
+.mds-ops .mds-log summary { color: var(--color-ink-secondary); font-size: 12px; cursor: pointer; }
+@container (max-width: 745px) {
+  .mds-console, .mds-runhead { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .mds-ops .mds-log { max-height: none; padding-inline: 12px; }
+}
